@@ -1,6 +1,11 @@
 import type { NextConfig } from "next";
 
 const config: NextConfig = {
+    experimental: {
+        agentUpgrade: false,
+    },
+    agentRules: false,
+
     poweredByHeader: false,
     reactCompiler: true,
 
